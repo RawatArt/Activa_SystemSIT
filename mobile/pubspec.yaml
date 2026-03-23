@@ -1,0 +1,52 @@
+name: activa_mobile
+description: Activa System - Mobile App for recording student development activities
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Local database
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+
+  # Secure storage for JWT
+  flutter_secure_storage: ^9.0.0
+
+  # HTTP client
+  dio: ^5.4.0
+
+  # Network connectivity
+  connectivity_plus: ^5.0.2
+
+  # Image handling
+  flutter_image_compress: ^2.1.0
+  image_picker: ^1.0.7
+
+  # Utilities
+  uuid: ^4.3.3
+  path_provider: ^2.1.2
+  path: ^1.9.0
+
+  # Charts
+  fl_chart: ^0.66.2
+
+  # Navigation
+  go_router: ^13.2.0
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  build_runner: ^2.4.8
+  isar_generator: ^3.1.0+1
+  mockito: ^5.4.4
+
+flutter:
+  uses-material-design: true
